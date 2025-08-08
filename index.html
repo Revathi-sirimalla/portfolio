@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Revathi Kumari | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0a192f;
+      color: #ccd6f6;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #112240;
+      color: #64ffda;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #112240;
+      box-shadow: inset 0 -1px 0 #233554;
+    }
+
+    nav a {
+      color: #ccd6f6;
+      text-decoration: none;
+      padding: 1rem 1.5rem;
+      display: inline-block;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #233554;
+      color: #64ffda;
+    }
+
+    main {
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #64ffda;
+      box-shadow: 0 0 25px #64ffda80;
+      margin-bottom: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #64ffda, 0 0 80px #64ffda40;
+    }
+
+    .intro h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.75rem;
+      color: #64ffda;
+    }
+
+    .intro p {
+      font-size: 1.1rem;
+      max-width: 750px;
+      margin: auto;
+      line-height: 1.7;
+      color: #8892b0;
+    }
+
+    footer {
+      background-color: #112240;
+      color: #8892b0;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        padding: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Revathi Kumari | Aspiring Software Engineer</p>
+  </header>
+
+  <nav>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="education.html">Education</a>
+    <a href="contact.html">Contact</a>
+    <a href="resume.html">Resume</a>
+  </nav>
+
+  <main>
+    <img src="img/revathi.jpg" alt="Revathi Kumari" class="profile-pic" />
+    <div class="intro">
+      <h1>Hello! I'm Revathi Kumari</h1>
+      <p>
+        A B.Tech final-year Computer Science student with a strong passion for full-stack development and software innovation. Dive into my projects, certifications, and experiences to see how I merge code with creativity.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Revathi Kumari | All rights reserved.
+  </footer>
+
+</body>
+</html>

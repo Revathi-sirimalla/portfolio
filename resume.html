@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Resume</title>
+  <style>
+    /* Reset & Base */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a192f;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      padding-top: 60px; /* To offset fixed navbar height */
+    }
+
+    /* Navbar Styles */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #112240;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.7);
+      display: flex;
+      justify-content: center;
+      z-index: 1000;
+      height: 60px;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li {
+      display: inline;
+    }
+
+    nav ul li a {
+      color: #64ffda;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 10px 12px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a:focus {
+      background-color: #64ffda;
+      color: #0a192f;
+      outline: none;
+    }
+
+    /* Main Content */
+    h1 {
+      text-align: center;
+      padding: 30px 0 10px;
+      font-size: 36px;
+      letter-spacing: 2px;
+      color: #64ffda;
+    }
+
+    .section-line {
+      width: 100px;
+      height: 2px;
+      background-color: #64ffda;
+      margin: 0 auto 30px;
+    }
+
+    .resume-container {
+      max-width: 900px;
+      margin: 0 auto 60px;
+      padding: 30px;
+      background-color: #112240;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .resume-section {
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      color: #64ffda;
+      font-size: 22px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #64ffda;
+      padding-bottom: 5px;
+    }
+
+    .resume-item {
+      margin-bottom: 15px;
+    }
+
+    .resume-item h3 {
+      margin: 0;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .resume-item p {
+      margin: 5px 0;
+      color: #a8b2d1;
+      font-size: 14px;
+    }
+
+    ul {
+      color: #ccd6f6;
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .download-link {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .download-link a {
+      background-color: #64ffda;
+      color: #0a192f;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .download-link a:hover {
+      background-color: #52e0c4;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="resume.html">Resume</a></li>
+    </ul>
+  </nav>
+
+  <h1>My Resume</h1>
+  <div class="section-line"></div>
+
+  <div class="resume-container">
+
+    <div class="resume-section">
+      <div class="section-title">Career Objective</div>
+      <p>
+        To secure a challenging role in a reputable organization where I can apply my technical, analytical, and problem-solving skills in software development, while continuously learning and growing with emerging technologies.
+      </p>
+    </div>
+
+    <div class="resume-section">
+      <div class="section-title">Education</div>
+      <div class="resume-item">
+        <h3>B.Tech in Computer Science – PACE Institute of Technology</h3>
+        <p>2022 – Present | CGPA: 8.12</p>
+      </div>
+      <div class="resume-item">
+        <h3>Intermediate – Vasavi Junior College</h3>
+        <p>2020 – 2022 | Percentage: 76%</p>
+      </div>
+      <div class="resume-item">
+        <h3>SSC – ZP High School</h3>
+        <p>2010 – 2020 | Percentage: 95%</p>
+      </div>
+    </div>
+
+    <div class="resume-section">
+      <div class="section-title">Technical Skills</div>
+      <ul>
+        <li>Languages: C, Python, R, JavaScript</li>
+        <li>Web Technologies: HTML, CSS, Bootstrap, JavaScript, React, Django</li>
+        <li>Frameworks: Spring Boot, MERN Stack</li>
+        <li>Database: MySQL, MongoDB</li>
+        <li>Tools: Git, GitHub, VS Code, Netlify</li>
+      </ul>
+    </div>
+
+    <div class="resume-section">
+      <div class="section-title">Projects</div>
+      <div class="resume-item">
+        <h3>SmartStick – A Smart Walking Stick</h3>
+        <p>IoT project with GPS tracking & emergency features.</p>
+      </div>
+      <div class="resume-item">
+        <h3>Travel & Tourism Management System</h3>
+        <p>Spring Boot + MySQL backend with Java Swing UI integration.</p>
+      </div>
+      <div class="resume-item">
+        <h3>Online Music Player</h3>
+        <p>Frontend project using HTML, CSS, JavaScript.</p>
+      </div>
+    </div>
+
+    <div class="resume-section">
+      <div class="section-title">Certifications</div>
+      <p style="color:#a8b2d1;">
+        Certified in Python, C, Data Structures, AWS, RDBMS, Git, Network Security, AI & ML, and Data Visualization.
+      </p>
+    </div>
+
+    <div class="resume-section">
+      <div class="section-title">Strengths</div>
+      <ul>
+        <li>Sincerity and dedication</li>
+        <li>Quick adaptability</li>
+        <li>Team collaboration</li>
+        <li>Continuous learning mindset</li>
+      </ul>
+    </div>
+
+    <div class="download-link">
+      <a href="REVATHI KUMARI SIRIMALLA.pdf" download>Download PDF Version</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

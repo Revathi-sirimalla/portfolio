@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a192f;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #112240;
+      box-shadow: inset 0 -1px 0 #233554;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ccd6f6;
+      text-decoration: none;
+      padding: 1rem 1.5rem;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #233554;
+      color: #64ffda;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 28px;
+      color: #64ffda;
+    }
+
+    .section-line {
+      width: 100px;
+      height: 2px;
+      background-color: #64ffda;
+      margin: 0 auto 30px;
+    }
+
+    .skills-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .skill-card {
+      background-color: #112240;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      width: 250px;
+      transition: transform 0.3s;
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .skill-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-bottom: 1px solid #64ffda;
+    }
+
+    .skill-title {
+      color: #64ffda;
+      font-size: 18px;
+      margin: 15px 0 5px;
+      text-transform: uppercase;
+    }
+
+    .skill-desc {
+      color: #a8b2d1;
+      font-size: 14px;
+      padding: 0 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h2>TECHNICAL SKILLS</h2>
+  <div class="section-line"></div>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <img src="img/code.jpg" alt="Programming Languages">
+      <div class="skill-title">Programming</div>
+      <div class="skill-desc">C, Python, R, JavaScript</div>
+    </div>
+
+    <div class="skill-card">
+      <img src="img/frontend.jpg" alt="Frontend Skills">
+      <div class="skill-title">Frontend</div>
+      <div class="skill-desc">HTML, CSS, Bootstrap, JavaScript, React</div>
+    </div>
+
+    <div class="skill-card">
+      <img src="img/backend.jpg" alt="Backend Skills">
+      <div class="skill-title">Backend</div>
+      <div class="skill-desc">Spring Boot, Django, Node.js (Basic)</div>
+    </div>
+
+    <div class="skill-card">
+      <img src="img/db.jpg" alt="Databases">
+      <div class="skill-title">Databases</div>
+      <div class="skill-desc">MySQL, MongoDB</div>
+    </div>
+
+    <div class="skill-card">
+      <img src="img/tp.jpg" alt="Tools">
+      <div class="skill-title">Tools</div>
+      <div class="skill-desc">Git, GitHub, VS Code, Netlify</div>
+    </div>
+
+    <div class="skill-card">
+      <img src="img/soft.jpg" alt="Soft Skills">
+      <div class="skill-title">Soft Skills</div>
+      <div class="skill-desc">Problem-Solving, Project Management, Teamwork, Quick Learning</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
